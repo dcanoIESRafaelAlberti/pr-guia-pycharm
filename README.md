@@ -28,7 +28,18 @@ Al terminar podrás crear o abrir un proyecto, organizar su código y documentac
 <a id="antes-de-empezar"></a>
 ## 1. Antes de empezar
 
-Necesitas **PyCharm**, **Python 3.14.x** y, si vas a clonar repositorios, **Git**. Puedes obtenerlos en las páginas oficiales de [PyCharm](https://www.jetbrains.com/pycharm/download/), [Python para Windows](https://www.python.org/downloads/windows/) y [Git](https://git-scm.com/install/). Si el equipo del aula ya está preparado, utiliza las instalaciones disponibles.
+Necesitas **PyCharm**, **Python 3.14.x** y, si vas a clonar repositorios, **Git**. 
+
+Puedes obtenerlos en las páginas oficiales de [PyCharm](https://www.jetbrains.com/pycharm/download/), [Python para Windows](https://www.python.org/downloads/windows/) y [Git](https://git-scm.com/install/)
+
+También puedes realizar la instalación desde PowerShell *(recuerda abrirla con la opción Ejecutar como administrador)*:
+
+```powershell
+winget install --id JetBrains.Toolbox -e
+winget install --id Python.Python.3.14 -e
+winget install --id Git.Git -e
+winget install --id GitHub.cli -e
+```
 
 | Concepto | Qué significa |
 |---|---|
